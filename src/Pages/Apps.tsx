@@ -33,38 +33,6 @@ useEffect(() => {
       setLoading(false);
     });
 }, []);
-  function getBackupApps(device: string): AppItem[] {
-    return [
-    { id: 201, 
-        title: `Chat Messenger for ${device}`, 
-        thumbnail: "https://picsum.photos", 
-        category: "Social" 
-    },
-    { id: 202, 
-        title: `Photo Editor Pro (${device})`, 
-        thumbnail: "https://picsum.photos", 
-        category: "Design" 
-    },
-      { id: 203, 
-        title: `Video Cutter - ${device}`, 
-        thumbnail: "https://picsum.photos", 
-        category: "Video" 
-    },
-    { id: 204, 
-        title: `${device} Cloud Storage`, 
-        thumbnail: "https://picsum.photos", 
-        category: "Productivity" },
-      { id: 205, title: `Music Stream for ${device}`, 
-      thumbnail: "https://picsum.photos", 
-      category: "Entertainment" 
-    },
-    { id: 206, 
-        title: `Fitness Tracker (${device})`, 
-        thumbnail: "https://picsum.photos", 
-        category: "Health" 
-    }
-    ];
-  }
 
   return (
     <div className="space-y-6">
